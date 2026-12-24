@@ -1,0 +1,57 @@
+@font-face{font-family:"Germania One";src:url(fonts/GermaniaOne.ttf);font-display:swap}
+:root{color-scheme:dark;--sea:#0f3c46;--deep:#092a32;--sail:#f0d5a4;--ink:#fbf3e4;--fire:#ff8a1f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Germania One","Arial Black",sans-serif;font-weight:400;line-height:1.08;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:24px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--sail);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--fire);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.in{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+
+/* home */
+.hero{position:relative;background:url(img/trio_battle.jpg) center 62%/cover;min-height:min(88vh,820px);display:flex;align-items:flex-end}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 45%,#0f3c46d0 82%,var(--sea))}
+.hero .in{position:relative;z-index:1;width:100%;display:flex;gap:clamp(20px,4vw,48px);align-items:flex-end;padding-block:36px}
+.hero img{width:clamp(130px,22vw,270px);border-radius:24px;box-shadow:0 12px 40px #0008;flex:none}
+.hero p{font-size:19px;margin:0;text-shadow:0 1px 6px #0009}
+.hero h1{text-shadow:0 2px 12px #0009}
+.soon{display:inline-block;margin-top:18px;background:var(--fire);color:#2a1200;font-weight:700;padding:9px 18px;border-radius:8px}
+.row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(32px,5vw,72px)}
+.row img{border-radius:14px}
+.row:nth-of-type(even) img{order:2}
+.row:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}
+.sail{background:var(--sail);color:#2b1c0c}
+.sail .in{padding-block:clamp(36px,5vw,64px)}
+.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:20px}
+.modes b{display:block;font:400 46px/1 "Germania One","Arial Black",sans-serif;margin-bottom:8px}
+footer{background:var(--deep)}
+footer .in{padding-block:36px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+footer a{padding-block:10px}
+footer span{margin-right:auto}
+
+/* privacy policy */
+.paper{background:#fffaf0;color:#23201b;color-scheme:light}
+.paper a{color:#0b5a6b}
+.paper header{background:var(--sea);color:var(--ink)}
+.paper header .in{display:flex;align-items:center;gap:18px;padding-block:18px}
+.paper header a{color:var(--ink);display:flex;align-items:center;gap:14px;font:400 26px/1 "Germania One","Arial Black",sans-serif;text-decoration:none}
+.paper header img{width:52px;border-radius:10px}
+.paper main{max-width:800px;margin:auto;padding:44px max(5vw,16px) 64px}
+.paper h2{font-size:28px;margin-top:1.5em}
+.paper p,.paper li{max-width:68ch}
+.paper li{margin-bottom:.5em}
+.paper ul,.paper ol{padding-left:1.3em}
+.key{background:#fbe7c0;border-radius:12px;padding:20px 22px}
+.key p:last-child{margin:0}
+.paper footer{color:var(--ink)}.paper footer a{color:var(--sail)}
+
+@media(max-width:760px){
+ .row,.row:nth-of-type(even){grid-template-columns:minmax(0,1fr)}
+ .row:nth-of-type(even) img{order:0}
+ .hero .in{flex-direction:column;align-items:flex-start;padding-block:32px}
+}
+@media(max-width:520px){.modes{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
